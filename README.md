@@ -1,18 +1,13 @@
-# AutoReconTool
-
-Automated reconnaissance tool for penetration testing.
-
-## Features
-- Host Discovery
-- Port Scanning
-- Service Detection (coming soon)
-- Report Saving
-
 ## Installation
+
 git clone https://github.com/AmanMaurya1312/AutoReconTool.git
+cd AutoReconTool
 
-## Usage
-python3 main.py
+# Create virtual environment
+python3 -m venv myenv
 
-## Author
-Aman Maurya
+# Activate virtual environment
+source myenv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
